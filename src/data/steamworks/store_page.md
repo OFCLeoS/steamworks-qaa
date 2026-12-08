@@ -1,0 +1,70 @@
+---
+source: https://partner.steamgames.com/doc/store/page
+timestamp: 2026-12-08
+title: store_page.md
+---
+
+Store Page, Building and Editing
+[Steamworks Documentation](https://partner.steamgames.com/doc/) > [Store Presence](https://partner.steamgames.com/doc/store) > [Store Page, Building and Editing](https://partner.steamgames.com/doc/store/page)
+This documentation will provide information on how to prepare your store page before release and update your store page after release.
+##  How to Build a Store Page
+From the landing page of the application, click “Edit Store Page” to edit the description, trailer, screenshots, etc. for your product. The checklist on the right-side of your landing page will include the required items for your store presence that will need to be completed before you can submit your product for review. You can check the [Release Process](https://partner.steamgames.com/doc/store/releasing) documentation for more information on how to prepare your product for release.  
+  
+You will need to complete the sections marked with a (*) in each tab. Each section will have more information on what you should include in that section. You can learn more in our [Graphical Assets - Overview](https://partner.steamgames.com/doc/store/assets) and [Trailers](https://partner.steamgames.com/doc/store/trailer) documentation. You can also check our [Review Process](https://partner.steamgames.com/doc/store/review_process) documentation for what we look for when reviewing your application.
+##  Early Access Store Page
+If you are releasing in Early Access, you will need to check the box under the Early Access tab and answer all the questions in that section. You can check out the [Early Access](https://partner.steamgames.com/doc/store/earlyaccess) documentation for more specific information about Early Access on Steam.
+##  Store Page Video Tutorial
+This Steamworks Tutorial details the process of creating and viewing your store page in Steam.  
+  
+<https://www.youtube.com/watch?v=lU1SFAa3QqM>
+##  Updated Features for your store page
+Note: These are new features that have been added since the above video was released.
+##  Under "Basic Info" Tab
+  * Accessibility support on Steam - Helping players find games that feature accessibility support - [More Info](https://store.steampowered.com/news/group/4145017/view/536595840131663918)  
+
+  * Controller Support for your game - Describe the devices supported by your game - [More Info](https://store.steampowered.com/news/group/4145017/view/3684558162504860650)  
+
+  * Expanded Social Media Links - More ways for players to find their way to your social media platforms - [More Info](https://steamcommunity.com/groups/steamworks/announcements/detail/4592070813172257798)  
+
+  * Anti-Cheat Declaration - Share anti-cheat information about your game - [More Info](https://store.steampowered.com/news/group/4145017/view/4547038620960934856)
+
+
+##  Under "Description" Tab
+  * New Visual Editor - See exactly how your game description will look as you work, with a real-time preview of your text, images, and other formatting. - [More Info](https://steamcommunity.com/groups/steamworks/announcements/detail/7126472323852954169?snr=2___)  
+
+  * Changes to Store Page Written Descriptions- [More Info](https://steamcommunity.com/groups/steamworks/announcements/detail/4201376568915048836)  
+
+    * No links to other websites - This means that you cannot use your store page to link to any other website, including social media pages. There are specific link fields provided within your store page editor for linking to common social media platforms or your own website.  
+
+    * No embedded imagery that mimics Steam store UI or buttons - You should not have images or animations that are meant to look like Steam UI such as images that look like wishlist buttons or game capsules or prices.  
+
+    * No images, links, or widgets pointing to other games on Steam - This means that you cannot use your store page description to advertise other products on Steam. If you have related products, you can set up bundles, franchises, or developer homepages.
+
+
+##  Under "Special Settings" Tab
+  * Pinned Bundles - Manage the order of the first bundles that appear on your store page - [More Info](https://steamcommunity.com/groups/steamworks/announcements/detail/4592070813172257798)  
+
+  * Related Games that you make - Control which developer, publisher, or franchise is highlighted below each game’s written description - [More Info](https://store.steampowered.com/news/group/4145017/view/4578559379959234050)  
+
+  * Feature a DLC - Highlight one item of DLC at the top of the DLC list in a bigger way - [More Info](https://store.steampowered.com/news/group/4145017/view/4578559379959234050)
+
+
+##  Store Beta Mode
+When you are initially creating your store page, or when editing an existing store page, you can see most of your changes in beta mode before making those changes public. To view your page in beta mode while editing your store page, simply click "Preview changes in store" link in the upper-right corner of your page.
+##  Where is my purchase button?
+If your product is not yet released on Steam, then purchase buttons and packages will not be visible when viewing your store page in beta mode. To make sure a purchase option is correctly configured, please check under "Store packages, pricing, & release dates" on your application landing page to ensure that pricing has been entered, and that the name of the package is what you intend to appear to the public. You can edit the package name by clicking on the package and selecting "Edit Package Name" from the right-hand column on the package landing page.
+##  Why do I see all my upcoming DLC listed?
+By default, any DLC that has been created for your application will be in beta mode and appear listed on your store page you while viewing your page in beta mode. Unless those DLC have been released, they will not appear to the public.
+##  Publishing a Store Page
+To publish a Store page, go to the "Edit a Store Page" section of your application and click the "Publish" tab. From there, you can compare versions and begin the publication process by pressing "Prepare for Publishing."   
+  
+Be mindful that publishing a store page will move ALL store page data and assets (including screenshots, trailers and library assets) to Steam's public servers. There, they can potentially be scrapped or datamined by 3rd party websites and shared on social media. This is true even if your app is in an unreleased or hidden state, so be careful not to inadvertently share an unannounced game or secret DLC project with the public this way!   
+  
+If you'd rather preview your store page yourself prior to publishing it for everyone, be sure to use the Store Beta Mode as described above.
+##  Editing Store Page After Release
+Once you have released your store page, you will have the option to update and make changes to your store page yourself by going to the “Publish” tab. The changes made on the store page will show up on the store page immediately after publishing them.  
+  
+If you would like to make edits to the store page but do not wish to set it public yet, you can do so by clicking "Save" at the bottom of the page and not publishing those changes. There will be a red bar at the top of the page if there are unpublished changes for the app's store page.  
+  
+Note: Your game's name cannot be changed once a game has been through pre-release review process. Please see [Changing Your Game's Name](https://partner.steamgames.com/doc/store/editing/name) for more details.  
+

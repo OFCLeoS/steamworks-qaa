@@ -1,0 +1,256 @@
+---
+source: https://partner.steamgames.com/doc/store/assets/promos
+timestamp: 2026-12-08
+title: store_assets_promos.md
+---
+
+Store Promo Graphical Assets
+[Steamworks Documentation](https://partner.steamgames.com/doc/) > [Store Presence](https://partner.steamgames.com/doc/store) > [Graphical Assets - Overview](https://partner.steamgames.com/doc/store/assets) > [Store Promo Graphical Assets](https://partner.steamgames.com/doc/store/assets/promos)
+If you are looking for all Steam asset specs, please see [Asset Overview](https://partner.steamgames.com/doc/store/assets).  
+  
+Many of the major events on Steam, including regular curated promotions, feature specific sizes of artwork that are unique to those promotional spaces.  
+  
+**You can access the full photoshop templates and details here:[ CURRENT TEMPLATES](https://www.dropbox.com/scl/fo/mhf604o6bdbcfr1scq7bx/h?rlkey=9bk0ggiwuvs4o1jdnej4xsy0c&st=5nnfeo09&dl=0) (As of June 11, 2026)  
+(Note: Please use this new template and remove any previous versions)**  
+  
+Many of these assets you can create yourself with your own design teams. Please send them to Valve with at least a week lead time so we can give you feedback and for our localization team to have time. We always translate Steam banners into 28+ languages.  
+  
+**NOTE: **All submitted assets must be under 5MB****
+**_STATIC ASSETS_**  
+  
+**What To Send Us**  
+
+  * **_Layered_** Photoshop (PSD) files **_under 5MB_** :  
+
+    * Main game/character art in highest resolution possible (smart object preferred). Doing so allows us to re-use these assets to create other Steam promotional art when necessary.  
+
+    * Logo (smart object preferred) separated from the art. Include all localized versions of the logo if applicable.  
+
+    * Any text should be editable in a separate “text” folder within the PSD document, so that it may be easily localized by our team. 
+  * Any fonts used (especially custom fonts).
+
+
+**_ANIMATED ASSETS_**  
+  
+**Notes**  
+
+  * Aim to have animations around 3 to 5 seconds in length. This helps keep final file size down for display on Steam. _**All final exported files must remain under 5MB**_.   
+
+  * Make a seamless loop with your animation. Please be aware that Steam is set to loop your animation regardless and this function cannot be turned off.   
+
+  * All animated assets will be exported as Webm and MP4 files without audio.  
+
+  * Do not include animations that have strobe effects which may not be suitable for users with photosensitivity epilepsy.   
+
+  * Avoid animations that may induce motion sickness.   
+
+  * All text (other than game or developer logos) that expresses a message to users (e.g. “now available” or “just updated”) must remain editable so that it can be localized:  
+
+    * Text cannot animate, and no effects can animate over top of text.  
+
+    * Do not flatten any text into the background or the animation.  
+
+    * When exporting your PNG sequence or MP4 file, be sure to turn off all text layers so that text is not flattened into the background.
+  * All essential information should fit within the green safe zone indicated in the template, as everything outside this area will get cut off on smaller screen sizes. 
+
+  
+**What To Send Us**  
+
+  * Photoshop files set up with a video timeline containing your art, messaging, and animation PNG sequence(s).  
+
+  * A folder containing your entire animation PNG sequence(s). If you cannot provide a PNG sequence, an MP4 file of the animation is also acceptable.  
+
+  * Any unique fonts used, especially custom fonts.
+
+
+  
+  
+| Asset Name  | Size  | Asset Type  | File Type  | Notes  |  
+| --- | --- | --- | --- | --- |  
+| **Pop-up Marketing Messages**  | 570px x 600px  | Static or Animated  | Static: JPG, PNG  
+Animated: MP4, WebM  | Game or update artwork with game logo. Short Call-to-action.  
+[See details](https://partner.steamgames.com/doc/store/assets/promos#popup)  |  
+| **Pop-up Marketing Messages - For Major Updates**  | 800px x 450px  | Static  | JPG, PNG  | Game update artwork with update logo. The game image will automatically be presented above this image.  
+[See details](https://partner.steamgames.com/doc/store/assets/promos#popup_update)  |  
+| **Spotlight Vertical Capsule**  | 748px x 896px  | Static  | JPG, PNG  | Required for Publisher/Franchise spotlights.  
+[See details](https://partner.steamgames.com/doc/store/assets/promos#spotlight_capsule)  |  
+| **Takeover Banner**  | 1850px x 450px  | Static or Animated  | Static: JPG, PNG  
+Animated: MP4, WebM  | Game or update artwork with game logo. Short Call-to-action.  
+[See details](https://partner.steamgames.com/doc/store/assets/promos#takeover)  |  
+| **Takeover Mobile Banner**  | 500px x 350px  | Static  | JPG, PNG  | Smaller version of Takeover Banner.  
+Required if running a Takeover  
+[See details](https://partner.steamgames.com/doc/store/assets/promos#takeover_mobile)  |  
+| **Main Capsule**  | 1232px x 706px  | Static  | JPG, PNG  | Used if takeover needs to share with another takeover. Should match the artwork, logo, and call-to-action as in the takeover.  
+[See details](https://partner.steamgames.com/doc/store/assets/promos#main_capsule)  |  
+| **Takeunder Banner**  | 1200px x 190px  | Static  | JPG, PNG  | Game or update artwork with game logo. Short Call-to-action.  
+[See details](https://partner.steamgames.com/doc/store/assets/promos#takeunder)  |  
+| **Takeunder Mobile Banner**  | 500px x 160px  | Static  | JPG, PNG  | Game or update artwork with game logo. Short Call-to-action.  
+[See details](https://partner.steamgames.com/doc/store/assets/promos#takeunder_mobile)  |  
+| **Sale Page Background**  | See template for sizing and clipping  | Static  | JPG, PNG  | Image that appears at the top and background of your sale page.  
+Required if there is a custom sale landing page  
+[See details](https://partner.steamgames.com/doc/store/assets/promos#salepagebackground)  |  
+| **Sale Page Logo**  | 1200px x 460px  | Static  | JPG, PNG  | This image is positioned at the top of your page, layered on top of the Sale Page Background. If animated, any motion must be really subtle.  
+Recommended  |  
+| **Store Page Banner**  | 1200px x 175px  | Static  | JPG, PNG  | Banner highlighting your sale event.  
+Required if there is a custom sale landing page  
+[See details](https://partner.steamgames.com/doc/store/assets/promos#storepagebanner)  |  
+| **Store Page Mobile Banner**  | 500px x 160px  | Static  | JPG, PNG  | Smaller version of Store Page Banner.  
+Required if there is a custom sale landing page  
+[See details](https://partner.steamgames.com/doc/store/assets/promos#storepagebanner_mobile)  |  
+| **Header Capsule**  | 920px x 430px  | Static  | JPG, PNG  | Artwork with the event logo. Short Call-to-action.  
+Required if there is a custom sale landing page for Daily Deal  
+[See details](https://partner.steamgames.com/doc/store/assets/promos#header_capsule)  |  
+  
+Templates for the above assets are available here: [ CURRENT TEMPLATES](https://www.dropbox.com/scl/fo/mhf604o6bdbcfr1scq7bx/h?rlkey=9bk0ggiwuvs4o1jdnej4xsy0c&st=5nnfeo09&dl=0)
+##  Pop-up Marketing Messages - Standard Formats
+**Usage:** Steam messages pop-up in their own window when Steam starts up, after exiting a game, or if a long amount of time has passed since the client was last started. Most of these messages also appear on the front page of Steam store, below top-sellers charts.  
+  
+  
+**Example:**  
+  
+![MidweekDealExample_2025_1_half.jpg](https://shared.fastly.steamstatic.com/community_assets/images/steamworks_docs/english/MidweekDealExample_2025_1_half.jpg) ![MM_DLC_Fallback.jpg](https://shared.fastly.steamstatic.com/community_assets/images/steamworks_docs/english/MM_DLC_Fallback.jpg) ![MM_MajorUpdate.jpg](https://shared.fastly.steamstatic.com/community_assets/images/steamworks_docs/english/MM_MajorUpdate.jpg)  
+  
+**Design:** Most pop-up marketing messages use existing game store page capsule images.  
+
+  * Midweek Deals, Weekend Deals, Now Available - these use the game's Main Capsule image  
+
+  * New DLC - these will use the store page Header Capsule image for each of the DLC  
+
+  * Major Update - these use the Event Cover Image from the update event itself
+
+  
+For best results, please make sure the logo in your game's Main Capsule image is clearly legible, and avoid additional text. Price and call-to-action button will automatically appear below the image.
+##  Pop-up Marketing Messages - For Major Game Updates
+**Usage:** These marketing messages are specifically designed to notify current and lapsed players about a major update or significant event happening in your game.   
+  
+Unlike standard marketing messages, these target fans of your game and link directly to your announcement blog post, rather than your game’s Store page. This blog post opens as an overlay above your game’s library detail page, allowing players to immediately update, download and play your game.   
+  
+**Asset Design Guidelines:** Ensure that the logo is clear and easy to read. The image should visually represent the new content featured in your major update. A call-to-action button will be automatically displayed below the image, and the update’s name will appear above it, so you shouldn’t need any additional text in the asset itself.   
+  
+**Size:** 800px x 450px, JPEG  
+  
+**Announcement Blog Post – Requirements** :  
+  
+Please ensure that the News Event (blog post) linked to your Marketing Message includes the following: 
+  1. **Content Summary** - The News Event should describe your update and outline the new features players can be excited about. This News Event must contain enough information for an experienced player to make an informed decision about whether to play the update or not, without them having to click off to research other sources.   
+
+  2. **Localization** - The post should be localized into the languages that matter to your community. Keep in mind that Steam is unlikely to show a marketing message to players if the linked News Event isn’t localized in their preferred language.   
+
+  3. **Visual Assets** - Include a few visual elements to showcase the update: screenshots, key art, trailers, or infographics are all encouraged—if available.
+
+
+**Important** : If your News Event doesn’t meet the above requirements, the Steam Team might not enable your Major Update Marketing Message for publication. However, you’ll still be able to publish your News Event normally. 
+  
+**Major Update Marketing Message Example:**  
+  
+| Source Asset (800x450):  | How it Appears in the Marketing Message:  | Where it Links (News Event):  |  
+| --- | --- | --- |  
+| ![MajorUpdate_MM_PalworldExample_source.jpeg](https://shared.fastly.steamstatic.com/community_assets/images/steamworks_docs/english/MajorUpdate_MM_PalworldExample_source.jpeg)  | ![MajorUpdate_MM_PalworldExample.jpeg](https://shared.fastly.steamstatic.com/community_assets/images/steamworks_docs/english/MajorUpdate_MM_PalworldExample.jpeg)  | ![MajorUpdate_MM_PalworldExample_blog.jpg](https://shared.fastly.steamstatic.com/community_assets/images/steamworks_docs/english/MajorUpdate_MM_PalworldExample_blog.jpg)  |  
+##  Pop-up Marketing Messages - For multi-game events
+If we're running a pop-up message to call out an event that contains multiple products, we'll need a custom vertical size asset. Here are some examples and details.  
+  
+**Examples (with CTAs):**  
+  
+| Regional sale event  | Publisher sale event  | Franchise sale event  |  
+| --- | --- | --- |  
+| ![MM_Quebec.jpg](https://shared.fastly.steamstatic.com/community_assets/images/steamworks_docs/english/MM_Quebec.jpg)  | ![](https://shared.fastly.steamstatic.com/community_assets/images/steamworks_docs/english/Pubsale2.png)  | ![](https://shared.fastly.steamstatic.com/community_assets/images/steamworks_docs/english/franchisesale2.png)  |  
+  
+**Size:** 570px x 600px, JPEG  
+  
+**Design:** For best results, you should include depictions of those products in the marketing message artwork. Ideally, this should utilize the full capsule image for games so that both the artwork and the game logo are visible and recognizable. Price and call-to-action button will automatically appear below the image. If there is any regional logo that needs to be used for specific regions, please include it in the PSD file. Please DO NOT include messaging like "Up to XX% off". Steam will automatically show that message on the store.
+##  Spotlight Vertical Capsule
+**Usage:** Spotlight vertical capsules appear on the home page under the "Discounts & Events" section. This asset is only required for Franchise and Publisher sale events. Spotlights referencing a single game will use that game's Store Vertical Capsule automatically.  
+  
+**Design:** The spotlight vertical capsule should include your game art and logos only. No additional text should be included, as the banner overlayed at the top of this asset will contain context (eg. "Publisher Sale"). For clarity, text like "Publisher Sale", "Free Weekend", or "Up to 90% off" should not be included. You will need to reserve space at the top of your capsule for this banner. "Franchise Sale" text in the art is the only exception.  
+  
+**Size:** 748px x 896px, JPEG/PNG (No transparency)  
+  
+**Example location on the Steam home page:**  
+  
+![spotlight_vertical_example.png](https://shared.fastly.steamstatic.com/community_assets/images/steamworks_docs/english/spotlight_vertical_example.png)
+##  Takeover Banner
+**Usage:** Steam Takeover is used only for the largest of game launches or specific Publisher Sales. This banner appears at the top of the Steam Store home page.  
+  
+**Design:** Steam Takeover images should be simple and eye-catching. Typically the singular key piece of artwork that represents your brand and your product logo. 
+Important: Critical text, logo, and main imagery must fit within the designated safe area In the template (940 x 380). The edges of the artwork must fade to a solid color.
+  
+**Size:** 1850px x 450px, PNG  
+**Video Size:** 1850px x 450px, MP4 & WebM  
+  
+![front_page_takeover_docs_yes.jpg](https://shared.fastly.steamstatic.com/community_assets/images/steamworks_docs/english/front_page_takeover_docs_yes.jpg)  
+**Acceptable: Critical text, logo, and imagery fit within the safe zone of the template. Edges of the artwork fade to a solid color.**  
+  
+  
+![front_page_takeover_docs_no.jpg](https://shared.fastly.steamstatic.com/community_assets/images/steamworks_docs/english/front_page_takeover_docs_no.jpg)  
+**Not Acceptable: Logo and main imagery fall outside of the template safe zone and may be cropped on smaller screen resolutions.**
+##  Takeover Mobile Banner
+**Usage:** This is a static mobile version of the Steam Takeover. It will be shown in browsers less than 500px wide.  
+  
+**Design:** Should match the design of the Takeover, but smaller. Use the whole size and fill the space with the logo and call-to-action.  
+  
+**Size:** 500px x 350px, PNG, JPG  
+  
+![takeover_mobile_yes.JPG](https://shared.fastly.steamstatic.com/community_assets/images/steamworks_docs/english/takeover_mobile_yes.JPG)  
+**Critical text and logo are large enough for mobile view.**
+##  Main Capsule
+**Usage:** When more than one Steam Takeover is running at the same time, we'll alternate between them. Whichever promotion is not featured in the takeover, we'll usually display in the Main Capsule instead. This is needed only for Publisher Sales.  
+  
+**Design:** This asset should match the artwork and messaging used in your Steam Takeover images.  
+  
+**Size:** 1232px x 706px, JPG or PNG
+##  Takeunder Banner
+**Usage:** The takeunder is typically utilized for events, showcases, and awards show. This banner appears near the top of the Steam Store home page, just below the Main Capsule carousel.  
+  
+**Design:** Steam Takeunder images should be simple, including the name of the event, the logo (if relevant), along with the dates of the event. This will be shown as a banner on the page, so you can use the full dimensions of the asset (no feathered edges).  
+  
+**Size:** 1200px x 190px, PNG  
+  
+![take_under.jpg](https://shared.fastly.steamstatic.com/community_assets/images/steamworks_docs/english/take_under.jpg)
+##  Takeunder Mobile Banner
+**Usage:** This is a static mobile version of the Steam Takeunder. It will be shown in browsers less than 500px wide.  
+  
+**Design:** Should match the design of the Takeunder, but smaller. Use the whole size and fill the space with logo and call-to-action.  
+  
+**Size:** 500px x 160px, PNG  
+  
+  
+![take_under_mobile.jpg](https://shared.fastly.steamstatic.com/community_assets/images/steamworks_docs/english/take_under_mobile.jpg)
+##  Sale Page Background
+**Usage:** This is the image that appears at the top and background of your sale page.  
+  
+**Design:** Critical content should be placed within the template safe area indicated by the 940-pixel-wide lime green box. The artwork can bleed out to the sides and down the page as desired. For example, you can run the background artwork at 1789 pixels width with a gradient fade to a solid color on the sides and bottom and then set the page background color to match this solid color in Steamworks.  
+  
+![1.png](https://shared.fastly.steamstatic.com/community_assets/images/steamworks_docs/english/1.png)
+##  Store Page Banner
+**Usage:** The Store Page Banner can be set to appear at the top of the store page of every game listed as part of your event. You can only make use of Store Page Banners if the creators of every single game included on your sale page are aware of and approve of such a banner. In other words, it should not surprise any developer that your banner appears on the top of their game's store page.  
+  
+**Design:** Store Page Banner images should be simple and eye-catching. Typically, the singular key piece of artwork that represents the sale event.  
+  
+**Size:** 1200px x 175px, PNG  
+  
+![gamebanner.png](https://shared.fastly.steamstatic.com/community_assets/images/steamworks_docs/english/gamebanner.png)
+##  Store Page Mobile Banner
+**Usage:** This is a mobile version of the Store Page Banner. It will be shown in browsers less than 500px wide.  
+  
+**Design:** Should match the design of the Store Page Banner, but smaller. Use the whole size and fill the space with logo and call-to-action.  
+  
+**Size:** 500px x 160px, PNG  
+  
+![store_page_banner_mobile_500x160.jpg](https://shared.fastly.steamstatic.com/community_assets/images/steamworks_docs/english/store_page_banner_mobile_500x160.jpg)
+##  Header Capsule
+  
+![header_sale.png](https://shared.fastly.steamstatic.com/community_assets/images/steamworks_docs/english/header_sale.png)  
+  
+**Usage:** This appears near the top of the Steam Home page in the Daily Deals section.  
+  
+**Design:** For best results, please use the key art and logo that is being used for the sale event. The art used for them should immediately tell the customer something important about the event. It should be graphically-centric and give the user some sense of what the event is about.  
+
+  * Do not include quotes or other strings of text beyond the title of the event.  
+
+  * The logo should be legible against the background.
+
+  
+**Size:** Please provide '920px x 430px' . Smaller sized images may be automatically generated from this.  
+  
+  
+

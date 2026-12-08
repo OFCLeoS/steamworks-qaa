@@ -1,0 +1,16 @@
+# Crawler
+crawl4ai
+# LlamaIndex core framework
+# LlamaIndex is a framework that makes it easier to connect LLMs to external data.
+llama-index-core
+
+# Ollama integration
+llama-index-llms-ollama
+llama-index-embeddings-ollama
+
+# Document loading
+llama-index-readers-file
+
+# Vector database
+chromadb
+llama-index-vector-stores-chroma # Connects LlamaIndex to ChromaDB.

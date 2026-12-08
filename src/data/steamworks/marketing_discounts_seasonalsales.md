@@ -1,0 +1,27 @@
+---
+source: https://partner.steamgames.com/doc/marketing/discounts/seasonalsales
+timestamp: 2026-12-08
+title: marketing_discounts_seasonalsales.md
+---
+
+Seasonal Sales
+[Steamworks Documentation](https://partner.steamgames.com/doc/) > [Sales and Marketing](https://partner.steamgames.com/doc/marketing) > [Discounting](https://partner.steamgames.com/doc/marketing/discounts) > [Seasonal Sales](https://partner.steamgames.com/doc/marketing/discounts/seasonalsales)
+##  Overview
+Four times a year, we run Steam-wide seasonal sale events. The seasonal sales are open to all released games (see FAQ) on Steam and joining is not prevented by being on discount cooldown nor does it create a discount cooldown. You can enter your discount for each via the [Discount Management page](https://partner.steamgames.com/promotion/discounts/dashboard/).  
+  
+Every game on Steam can join a seasonal sale and any discount set to 20% or greater will automatically trigger email notifications to players with your game on their wishlist. Discounted titles are eligible to appear in various 'specials' sections throughout Steam, based on your game's tags, popularity of your game, and to users that it is recommended.  
+  
+The seasonal sales take over the Steam store experience in a big way, redesigning the front page to thematically show off the sale. A selection of titles will be shown on the front page in different areas and our recommendation engine will sort the featuring. The front page will refresh the options regularly throughout the sale to display fresh games for customers who are browsing often. The goal is to get every featured title a chance to maximize their visibility for the entirety of the sale, and not just a 24-hour period (which is what the featuring used to be) and to make it easy for customers to find the great games and great deals.
+##  Dates
+##  **Winter Sale 2026** | 17 December, 2026 - 4 January, 2027
+##  **Spring Sale 2027** | 18 March, 2027 - 25 March, 2027
+##  **Summer Sale 2027** | 24 June, 2027 - 8 July, 2027
+##  **Autumn Sale 2027** | TBD
+##  Frequently Asked Questions
+#### Q: Can I participate in Steam-wide seasonal sale events if my product recently launched or had a price increase?
+A: Generally, you cannot submit a discount within 30 days of release or a price increase in any currency. See Price Introduction Cooldowns in the [Discount Rules](https://partner.steamgames.com/doc/marketing/discounts#21) for details. However, if your 30-day Price Introduction Cooldown ends during a seasonal sale, you could choose to join the sale already in progress by manually entering a custom discount once your cooldown ends (i.e., 30 days or more from your release date or price increase).  
+  
+In any case, there are always future opportunities to put your game on discount, so you shouldn't feel pressured to change your release date or pricing updates for the sake of a seasonal sale event.
+#### Q: I increased my price in the last 30 days for one or more currencies, can I discount?
+A: No, products cannot be discounted for 30 days after any currency price increase, within 30 days of release or 30 days from when the launch discount ends. For more information on pricing, see our [documentation here](https://partner.steamgames.com/docadmin/edit/store/pricing).  
+

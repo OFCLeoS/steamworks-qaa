@@ -1,0 +1,161 @@
+---
+source: https://partner.steamgames.com/doc/store/reviews
+timestamp: 2026-12-08
+title: store_reviews.md
+---
+
+User Reviews
+[Steamworks Documentation](https://partner.steamgames.com/doc/) > [Store Presence](https://partner.steamgames.com/doc/store) > [User Reviews](https://partner.steamgames.com/doc/store/reviews)
+##  Overview
+Users who have recorded playtime on your product on Steam can write reviews to indicate whether they recommend your product to others. These reviews may appear on your product's store page and in the Steam Community, depending on how many other users find them helpful. The aggregate of positive and negative reviews is used to calculate a review score which is also displayed on your store page, giving an overview of how customers have reviewed your product in the last 30 days and over its lifetime.  
+  
+Reviews are an easy way for customers to share their experience with your product, and to describe how your game or software has matched their expectations. Customer expectations can be set any number of ways—through the marketing on the product page itself, through gameplay videos or stills, and through pre-release copies sent to press, etc. It can be helpful to use reviews as a feedback channel to understand if expectations are being set and met correctly.
+##  Developer Usage Rules
+We’re pretty confident in the data we’re getting from user reviews on products across Steam. As such, we don’t see customer benefit from individual developers or games soliciting reviews from customers. Along those lines, below are rules for things you shouldn’t do with regards to user reviews:  
+  
+
+  * Don’t attempt to abuse or artificially manipulate the review system.  
+
+  * Don’t solicit reviews in exchange for any games, DLC, money, or other rewards. The exception is sending a copy of your game to press or internet personalities to get previews or reviews.  
+
+  * Don’t ask customers to review your product from within your application.
+
+
+##  How Reviews Are Displayed
+  * [Early Access](https://partner.steamgames.com/doc/store/earlyaccess): Once a product fully releases from Early Access, reviews from the Early Access period will be marked on the store page. If a user updates their Early Access review after the product has been released, the Early Access flag on the review will be removed.  
+
+  * Free Reviews: When leaving a review, customers may specify if they acquired a product for free. This is recommended for press or promotional copies.  
+
+  * Pre-Release Reviews: If someone receives a copy of your product before release (usually via a release-override key) and writes a review, that review will be marked as a "Pre-Release Review."  
+
+  * [Advance Access](https://partner.steamgames.com/doc/store/advancedaccess): If someone receives a copy of your product during advance access and writes a review in that initial period, that review will be shown to other users (the same as when the game is officially fully released).  
+
+  * Review Score: At the top of the store page are two review scores - one from the past 30 days, and one for the product's lifetime. Only purchases (not key activation) made by the reviewing account are included in the review score.
+
+
+##  Reviews In the Steam Library
+After playing a game for a period of time, users will be prompted to leave a review inside the Steam client. If a user leaves a negative review for a game and subsequently continues to log substantial playtime, Steam may prompt them to update their review. This can be valuable in cases where issues customers had at the time of their review may have been addressed or their opinion of the game has changed.
+##  Moderating Reviews
+We work hard to make Steam a place where customers can express themselves and share their opinions about games. Sometimes reviews will contain abuse, harassment, or otherwise violate Steam's rules and guidelines. We depend on customers and developers to let us know when a review may violate these rules.
+##  Customer Review Guidelines
+We ask that customers adhere to the following [Rules and Guidelines for User Reviews](https://help.steampowered.com/en/faqs/view/6862-8119-C23E-EA7B#reviews):  
+
+  * Do not direct abuse or insults at other players, developers, or groups.  
+
+  * Do not include threats or encouragement of harm.  
+
+  * Do not use reviews for commercial purposes. Examples include: advertisements, referrals, or promotions.  
+
+  * Do not artificially influence review scores. Examples include: using multiple accounts to leave reviews; coercing other players to leave reviews; or accepting payments or other compensation to leave reviews.  
+
+  * If a copy of the game was received for free, this should be disclosed in the review itself.
+
+
+##  Off-Topic Reviews
+Sometimes customers will include content in reviews that may not clearly violate Steam's rules, but could be considered 'off-topic', or contain no content at all. These reviews typically are not upvoted as 'helpful' by other members of the Steam community, which reduces their overall visibility. Additionally, moderators may flag a review as 'Off-Topic' based on submitted reports, which will also reduce the visibility of the review.
+##  Flagging Reviews
+If you find reviews that break these rules, you can help by flagging them for moderation.   
+  
+To flag a review:  
+
+  1. Click the "Recommended" or "Not Recommended" headline of a review to open up the detail view of that review.  
+
+  2. You will find a orange section in the right-hand column for "moderator controls" where you will see a drop-down for flagging the review.  
+
+  3. Select "Abusive" if the review contains threats, wishes of harm, or is otherwise abusive to developers or users.  
+
+  4. Select "Off-Topic" If the review is uninformative or not related to the product, the development, or the experience of being part of the community.   
+
+  5. Select "Violates Community Guidelines" If the review violates other [review guidelines](https://help.steampowered.com/en/faqs/view/6862-8119-C23E-EA7B#reviews).  
+
+  6. With either choice, you will get a confirmation dialogue. Then select "OK". 
+
+
+Reviews that are confirmed to violate Steam's rules will be banned, which removes them from Steam and removes their contribution to a product's review score. Reviews that are determined to be 'Off-Topic' will have their visibility reduced, but will still contribute to a product's review score.
+##  Did we get it wrong?
+If a review you flagged was marked as resolved by Valve's moderation team and you think we made a mistake, please [contact us](https://help.steampowered.com/en/wizard/HelpWithPublishing?issueid=929) for more clarification.   
+  
+Briefly describe the situation along with a link to the review in question. We're happy to take another look and provide more information on our decision.
+##  Responding To Reviews
+There may be cases where the reviewer is missing important information, or may have encountered a bug that has since been resolved. To help keep the community on-track, we have provided tools for developers to respond directly to such reviews.  
+  
+This response will be visible to anyone who can see the review and will be marked as an official response from the developer.   
+  
+To reply directly to a review:  
+
+  1. Click the "Recommended" or "Not Recommended" headline of a review to open up the detail view of that review.  
+
+  2. You will find a orange section in the right-hand column for "moderator controls" where you will see a link for "Write Official Developer Response."  
+
+  3. Once you click the link, you will be provided with a text field to enter your response. Please remember to keep it clear and concise.  
+
+  4. This response will then appear immediately below the related review and will be visible to anyone that can see the review.
+
+Though it may be tempting, not every review needs to be responded to. A developer response will frequently draw more attention than the original statement, potentially turning a small issue into a much larger community discussion. It's also not a good idea to use this feature to refute customer opinions. Your direct attention can be seen as validation or a defensive attempt to silence your customers.
+##  Best Practices
+You're going to encounter reviews of all types. Some will be tremendously helpful and constructive, while others may represent frustrating or incomplete assessments of a product. Reviews should be used as one channel for feedback, but don't let them dominate or distract efforts away from the product.   
+  
+
+  * Set a limit on the amount of time spent reading reviews. Once the meaningful high-level feedback has been extracted, direct your attention back to working on the product.  
+
+  * Don't respond to every review. There will be times that something is worth clarifying with a response, but be very thoughtful about how your communication will be received.   
+
+  * Don't argue with reviewers. Let your community answer each others' questions. Your response can be seen as an attempt to silence or refute someone's opinion.   
+
+  * Read our [Moderation Best Practices](https://partner.steamgames.com/doc/marketing/community_moderation) article, as much of the information there applies to reviews as well. 
+
+
+##  Review Bombing
+A review bomb is when a large amount of players use reviews to voice their unhappiness, lower a review score and provoke a response. This can be an unsettling and overwhelming experience, especially without an obvious way to address it. The good news is that there are features you can utilize to manage the effects of a review bomb. There are also best practices that you can follow to avoid making matters worse.
+##  What should I do?
+  * Reach out to us via email or through our [Partner Support](https://help.steampowered.com/en/wizard/HelpWithPublishing?issueid=929) channel. We can give you more information, along with adding extra moderators to help you flag abuse and keep an eye on your discussion hub.   
+
+  * Spend time figuring out where the review bomb came from. If you broke a feature or introduced a new bug, it's probably as simple as getting to work on fixing it and weathering the storm of negativity. If it's something that is unrelated to the product or provided service, the abnormal period of volume will be removed from the overall score. You can read more about how we make that distinction [here](https://steamcommunity.com/games/593110/announcements/detail/1808664240333155775).  
+
+  * Don't censor or publicly argue with reviewers - it's a battle you won't win. We've never seen it work at stopping negative reviews, but it's an effective way to keep them coming.  
+
+  * Don't let someone on your team become a target. If you do communicate, consider doing so from an anonymous developer account. You can create an account specifically for this and add it to your partner group from your [Permissions Overview](https://partner.steamgames.com/pub/home/) page.  
+
+  * Prioritize the mental and emotional well-being of your team. This is a potential cost of a review bomb that is hard to measure, but will likely be the biggest challenge faced during an event like this.
+
+
+##  It will return to normal
+In all examples, the surge of volume and sentiment will calm down after a few days. The reviews during that period will be bucketed by Steam and identified as such by your customers. In the case of off-topic bombs, those reviews will not contribute to your overall score.  
+  
+The majority of reviews associated with bombs aren't typically marked as helpful. Once the campaign is over, it's less likely that they will be surfaced in your review feed. We also haven't seen a correlation between review bombs and purchasing behavior.
+##  API Access to Reviews
+You can make an API call to get programmatic access to user reviews within a certain date range, or meeting certain criteria. Learn more [here](https://partner.steamgames.com/doc/webapi/IUserReviewsService#GetAppReviews).
+##  Frequently Asked Questions
+**Q. I'm a game developer. Can I respond to reviews?**  
+A. Yes, when you post in the comments of reviews on your product, your comment will be flagged as being from the developer.  
+Additionally, you can use the specific provided area to leave a developer comment that will appear more prominently.  
+  
+**Q. I'm a developer. Can I delete reviews of my product?**  
+A. Not directly. If you find abusive reviews, you can flag them. The review will continue to be listed on your store page until a moderator deletes the review or removes the flag.  
+  
+**Q. My game or software has changed a lot since it launched. Will reviews reflect that?**  
+A. The reviews that are shown most prominently on your store page are selected from recently-written, helpful reviews, which should reflect the current state of your game or software. Older reviews will phase out over time and any reviews written during Early Access will be labeled as such.  
+  
+**Q. Do customers need to have purchased my game in order to write a review of it?**  
+A. Purchase is not required. Customers may write a review for any product they have launched via Steam. Whether that customer registered a Steam key obtained elsewhere, participated in a Steam Free Weekend, played a Free game, or played a game via Family Library Sharing, they will be able to write a review for your product if they have playtime. The customer's playtime in that game or time in that software title will appear next to their review.   
+  
+While reviews from all the above situations will be listed and readable, not all reviews count toward the game's review score. Only reviews posted from an account that has purchased on Steam and played the game will count toward the review score for that game.  
+  
+**Q. Can customers write a negative review?**  
+A. Yes. Customers can leave a negative or positive review for any reason. If customers are unhappy with the product, or don't believe that it is delivering on what it promises, they may use the review to tell other customers why they do not recommend it.   
+  
+**Q. Can customers report abusive reviews?**  
+A. Yes, similar to other content shared on Steam, each review will have a 'flag' button to report offensive content.  
+  
+**Q. Some customers are basing their review on practices or data not related to the game. Is that allowed?**  
+A. Yes. Steam reviews tend to be a reflection of how happy customers are with the game itself as well as the value proposition, the business practices, and the experience of being part of that game’s community. This is all valid feedback and a reflection of how customers feel about the experience provided by your game.  
+  
+**Q. My game is being review bombed. Will Steam tag it and remove it from my score?**  
+A. If your score is being affected by a review bombing (an anomalous change in volume and sentiment), you should reach out to Valve through email or through our [Partner Support](https://help.steampowered.com/en/wizard/HelpWithPublishing?issueid=929) channel so that the team can assess the reviews and give you more information.  
+  
+**Q. Can I use Steam User Reviews in my marketing material?**  
+A. If you would like to use a user review in your marketing material, please reach out to that user and get their permission.  
+  
+**Q. Does my review score impact my visibility on the store?**  
+As long as your game's reviews are Mixed or above (40%+), review score is **not a factor** in algorithmic visibility. If your game dips below 40% into Mostly Negative, your game will be less likely to be featured.  
+
