@@ -14,3 +14,4 @@ Question and Answering LLM-based System for the [Steamworks](https://partner.ste
 - .venv\Scripts\activate
 - pip install -r requirements.txt
 - crawl4ai-setup
+- ollama pull nomic-embed-text
