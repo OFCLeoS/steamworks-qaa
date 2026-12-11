@@ -39,15 +39,62 @@ index = VectorStoreIndex.from_vector_store(vector_store, embed_model=embed_model
 # Top 3 document chunks will be obtained
 retriever = index.as_retriever(similarity_top_k=3)
 
-while True:
+def start_session():
+    while True:
 
-    question = input("\n\n> ")
-    
-    if question.lower() == "exit":
-        break
-    print("Generating...")
-    print()
+        question = input("\n\n> ")
+        
+        if question.lower() == "exit":
+            break
+        print("Generating...")
+        print()
 
+        # Prompt Chaining Starts here
+        query_understanding = generate_output(llm, p.get_query_understanding_system_prompt(),question)
+        llm.temperature = 0.05 # Structured output, we went with a low temperature
+        query_transformation = generate_json_output(llm, p.get_query_transformation_system_prompt(),p.get_query_transformation_user_prompt(question, query_understanding), p.QUERY_TRANSFORMATION_SCHEMA)
+        llm.temperature = BASE_TEMP
+        
+        # We really only used the assertion to keep the IDE quiet
+        assert query_transformation is not None
+        qt_json = json.loads(query_transformation)
+        
+        sources = []
+        contexts = []
+
+        for query in qt_json["queries"]:
+            results = retriever.retrieve(query)
+            contexts.extend(results)
+            
+        for node in contexts:
+            metadata = node.metadata
+            file_path = metadata.get("file_path")
+            # This is not very efficient
+            with open(file_path, "r", encoding="utf-8") as file:
+                file.readline()  # We skip first line
+                source = file.readline().split("source:", 1)[1].strip()
+                if (source not in sources):
+                    sources.append(f"- {source}")
+
+        context = "\n\n".join(node.text for node in contexts)
+        
+        context_analysis = generate_output(llm, p.get_context_analysis_system_prompt(), p.get_context_analysis_user_prompt(question, query_understanding, context))
+        
+        # print(f"Query Understanding:\n{query_understanding}\n---------\nQuery Transformation:\n{query_transformation}\n---------\nContext Analysis:\n{context_analysis}")
+        
+        # print(f"Final: {p.get_final_user_prompt(question,query_understanding,context_analysis, context)}")
+
+        print("\nAnswer:")
+        for r in llm.stream_chat([
+            ChatMessage(role = "system", content = p.get_final_system_prompt()),
+            ChatMessage(role = "user", content = p.get_final_user_prompt(question,query_understanding, context_analysis, context))]):
+            print(r.delta, end="", flush=True)
+
+        
+        print(f"\nSources:\n{"\n".join(source for source in sources)}")
+
+# We will use this for comparisons (It's a duplicate of the above, just without the typewritter effect)!
+def generate(question):
     # Prompt Chaining Starts here
     query_understanding = generate_output(llm, p.get_query_understanding_system_prompt(),question)
     llm.temperature = 0.05 # Structured output, we went with a low temperature
@@ -57,7 +104,6 @@ while True:
     # We really only used the assertion to keep the IDE quiet
     assert query_transformation is not None
     qt_json = json.loads(query_transformation)
-    # TODO: Make sure we got valid structure? Don't think its 100% sure
     
     sources = []
     contexts = []
@@ -79,21 +125,8 @@ while True:
     context = "\n\n".join(node.text for node in contexts)
     
     context_analysis = generate_output(llm, p.get_context_analysis_system_prompt(), p.get_context_analysis_user_prompt(question, query_understanding, context))
-    
-    # print(f"Query Understanding:\n{query_understanding}\n---------\nQuery Transformation:\n{query_transformation}\n---------\nContext Analysis:\n{context_analysis}")
-    
-    # print(f"Final: {p.get_final_user_prompt(question,query_understanding,context_analysis, context)}")
-    # nodes = retriever.retrieve(question)
-    # for node in nodes:
-    #     print(node.text)
-    #     print(node.score)
-    
 
-    print("\nAnswer:")
-    for r in llm.stream_chat([
-        ChatMessage(role = "system", content = p.get_final_system_prompt()),
-        ChatMessage(role = "user", content = p.get_final_user_prompt(question,query_understanding, context_analysis, context))]):
-        print(r.delta, end="", flush=True)
-
+    return generate_output(llm, p.get_final_system_prompt(), p.get_final_user_prompt(question,query_understanding, context_analysis, context))
     
-    print(f"\nSources:\n{"\n".join(source for source in sources)}")
+if __name__ == "__main__":
+    start_session()
