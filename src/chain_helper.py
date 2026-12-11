@@ -14,3 +14,17 @@ def generate_output(llm: Ollama, system_prompt: str, user_prompt : str):
     ])
 
     return response.message.content
+
+def generate_json_output(llm: Ollama, system_prompt: str, user_prompt : str, schema):
+    response = llm.chat([
+    ChatMessage(
+        role="system",
+        content=system_prompt
+    ),
+    ChatMessage(
+        role="user",
+        content=user_prompt
+    )
+    ], format = schema)
+
+    return response.message.content

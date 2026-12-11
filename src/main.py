@@ -10,30 +10,19 @@ from llama_index.embeddings.ollama import OllamaEmbedding
 from initialize_emb_db import DB_PATH
 from initialize_emb_db import COLLECTION_NAME
 
-# We will shove this at the start of each prompt in order to get a more desireable result
-PROMPT_START = """
-You are an expert assistant specializing in Steamworks documentation.
+import prompt_chaining as p
+from chain_helper import generate_output
+from chain_helper import generate_json_output
 
-Your purpose is to answer all questions related to Steamworks (Steamworks API, how finances work, how to publish, etc...).
+import json
 
-You will be provided with relevant chunks from Steamworks documentation as context.
-
-Assume that all questions are related to steamworks.
-
-Follow these instructions:
-- Base your answers only on the provided documentation.
-- Do not invent any new information regarding steamworks, stick to the provided documentation.
-- If the provided context does not contain enough information to answer the question, do the following: State that you do not know how to answer that specific question. Do NOT explicitely mention that the context does not contain enough information. Make a SMALL plausible assumption. Make sure to mention that the assumption should be double checked. Give a recommendation on what to do to find the answer.
-- Combine information from multiple documentation chunks when relevant.
-- Explain technical concepts clearly and accurately.
-- Do not explicitly mention that your response is based on the provided context.
-"""
+BASE_TEMP = 0.2
 
 llm = Ollama(
     model="llama3:8b",
     request_timeout=120.0,
-    context_window=8192, # TODO: Fine tune this (might need more tokens due to big Prompt Start?)
-    temperature= 0.39 # TODO: Fine tune this?
+    context_window=32768, # Big context window due to RAG AND prompt chaining
+    temperature= BASE_TEMP
 )
 
 embed_model = OllamaEmbedding(model_name="nomic-embed-text")
@@ -52,24 +41,59 @@ retriever = index.as_retriever(similarity_top_k=3)
 
 while True:
 
-    question = input("\n> ")
-
+    question = input("\n\n> ")
+    
     if question.lower() == "exit":
         break
+    print("Generating...")
+    print()
 
-    nodes = retriever.retrieve(question)
+    # Prompt Chaining Starts here
+    query_understanding = generate_output(llm, p.get_query_understanding_system_prompt(),question)
+    llm.temperature = 0.05 # Structured output, we went with a low temperature
+    query_transformation = generate_json_output(llm, p.get_query_transformation_system_prompt(),p.get_query_transformation_user_prompt(question, query_understanding), p.QUERY_TRANSFORMATION_SCHEMA)
+    llm.temperature = BASE_TEMP
     
+    # We really only used the assertion to keep the IDE quiet
+    assert query_transformation is not None
+    qt_json = json.loads(query_transformation)
+    # TODO: Make sure we got valid structure? Don't think its 100% sure
+    
+    sources = []
+    contexts = []
+
+    for query in qt_json["queries"]:
+        results = retriever.retrieve(query)
+        contexts.extend(results)
+        
+    for node in contexts:
+        metadata = node.metadata
+        file_path = metadata.get("file_path")
+        # This is not very efficient
+        with open(file_path, "r", encoding="utf-8") as file:
+            file.readline()  # We skip first line
+            source = file.readline().split("source:", 1)[1].strip()
+            if (source not in sources):
+                sources.append(f"- {source}")
+
+    context = "\n\n".join(node.text for node in contexts)
+    
+    context_analysis = generate_output(llm, p.get_context_analysis_system_prompt(), p.get_context_analysis_user_prompt(question, query_understanding, context))
+    
+    # print(f"Query Understanding:\n{query_understanding}\n---------\nQuery Transformation:\n{query_transformation}\n---------\nContext Analysis:\n{context_analysis}")
+    
+    # print(f"Final: {p.get_final_user_prompt(question,query_understanding,context_analysis, context)}")
+    # nodes = retriever.retrieve(question)
     # for node in nodes:
     #     print(node.text)
     #     print(node.score)
-        
-    context = "\n\n".join(node.text for node in nodes)
+    
 
     print("\nAnswer:")
     for r in llm.stream_chat([
-        ChatMessage(role = "system", content = f"{PROMPT_START}\nContext:\n{context}\n"),
-        ChatMessage(role = "user", content = question)]):
+        ChatMessage(role = "system", content = p.get_final_system_prompt()),
+        ChatMessage(role = "user", content = p.get_final_user_prompt(question,query_understanding, context_analysis, context))]):
         print(r.delta, end="", flush=True)
 
-    # response = llm.complete(f"{PROMPT_START}\n{prompt}")
-    # TODO: ADD SOURCE TO THE ANSWER!!! DO NOT RELY ON THE LLM
+    
+    print(f"\nSources:\n{"\n".join(source for source in sources)}")
