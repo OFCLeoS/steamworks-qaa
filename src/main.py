@@ -92,7 +92,7 @@ def start_session():
 
         
         print(f"\nSources:\n{"\n".join(source for source in sources)}")
-
+        
 # We will use this for comparisons (It's a duplicate of the above, just without the typewritter effect)!
 def generate(question):
     # Prompt Chaining Starts here
@@ -128,5 +128,37 @@ def generate(question):
 
     return generate_output(llm, p.get_final_system_prompt(), p.get_final_user_prompt(question,query_understanding, context_analysis, context))
     
+# Retrieves only contexts (for comparison only)
+def get_contexts_only(question):
+    # Prompt Chaining Starts here
+    query_understanding = generate_output(llm, p.get_query_understanding_system_prompt(),question)
+    llm.temperature = 0.05 # Structured output, we went with a low temperature
+    query_transformation = generate_json_output(llm, p.get_query_transformation_system_prompt(),p.get_query_transformation_user_prompt(question, query_understanding), p.QUERY_TRANSFORMATION_SCHEMA)
+    llm.temperature = BASE_TEMP
+    
+    # We really only used the assertion to keep the IDE quiet
+    assert query_transformation is not None
+    qt_json = json.loads(query_transformation)
+    
+    contexts = []
+    
+    # Array of paths that have been added to results.
+    paths = []
+
+    for query in qt_json["queries"]:
+        results = retriever.retrieve(query)
+        contexts.extend(results)
+        
+    results = []
+    
+    for node in contexts:
+        metadata = node.metadata
+        file_path = metadata.get("file_path")
+        if file_path not in paths:
+            paths.append(file_path)
+            results.append({"id": file_path, "text" : node.text})
+
+    return results
+
 if __name__ == "__main__":
     start_session()

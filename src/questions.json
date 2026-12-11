@@ -1,0 +1,13 @@
+[
+    {
+        "id": "Q1",
+        "question": "How can I implement achievements in my game using Steamworks?",
+        "relevant_documents": [
+            "features_achievements.md",
+            "features_achievements_ach_guide.md",
+            "api_ISteamUserStats.md",
+            "sdk_api.md",
+            "sdk.md"
+        ]
+    }
+]

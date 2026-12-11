@@ -3,7 +3,7 @@ from sklearn.metrics.pairwise import cosine_similarity
 
 from pathlib import Path
 
-DATA_PATH = Path("../data")
+DATA_PATH = Path("data/")
 
 documents = []
 document_ids = []
