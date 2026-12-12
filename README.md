@@ -62,3 +62,8 @@ python .\initialize_emb_db.py
 python .\main.py
 ```
 Once you see a ">", you can begin writting.
+
+10. To leave, write "exit" instead of a prompt.
+```powershell
+> exit
+```
