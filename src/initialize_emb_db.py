@@ -11,8 +11,6 @@ DATA_PATH = "./data"
 DB_PATH = "./embeddings"
 COLLECTION_NAME = "steamworks"
 
-# TODO: Make this run automatically?
-
 def main():
     # We initialize the embedding model.
     # (NOTE: Ollama must be running and nomic-embed-text must be installed!)

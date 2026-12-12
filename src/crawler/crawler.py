@@ -39,7 +39,6 @@ async def main():
 
         i = 0
         while i < len(URLS):
-            # TODO: Recheck
             await asyncio.sleep(1) # Rate limiting as to not overload steam servers
             
             print(f"Crawling: {URLS[i]}")
